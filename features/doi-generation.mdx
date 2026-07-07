@@ -1,0 +1,98 @@
+---
+title: "DOI Generation on mVedra: From Upload to Global Discovery"
+sidebarTitle: "DOI Generation"
+description: "How mVedra's 4-step DOI generation process works — from uploading your research content to receiving a globally resolvable Digital Object Identifier."
+---
+
+mVedra gives every Indian researcher a straightforward path to a permanent, globally recognised Digital Object Identifier. As India's DataCite Consortium Lead, mVedra issues DOIs that comply with international DataCite standards, meaning your work lands in the same global infrastructure used by universities and institutions around the world. Whether you are submitting a single journal article or hundreds of dissertations in one batch, the process starts with a four-step form and ends with a DOI that resolves anywhere on earth via [doi.org](https://doi.org).
+
+## The 4-Step Submission Process
+
+<Steps>
+  <Step title="Upload Your Content">
+    Begin by uploading your research file — a PDF, dataset, software archive, or any of the [30+ content types](/features/content-types) mVedra supports. The upload is encrypted in transit and stored securely on mVedra's cloud infrastructure. You do not need to worry about file size limits for standard document formats.
+  </Step>
+  <Step title="Fill in Metadata">
+    After your file is uploaded, you complete a metadata form. mVedra's metadata auto-fill assistance reads key fields from your document and pre-populates them where possible — saving you time and reducing manual entry errors. You review and confirm details such as:
+
+    - **Title** — the full title of your work
+    - **Creators** — author names, affiliations, and ORCID iDs
+    - **Publication year** — the year the work was created or first published
+    - **Resource type** — the content type (e.g. Journal Article, Dataset, Dissertation)
+    - **Publisher** — your institution, journal, or organisation
+    - **Description / Abstract** — a plain-language summary of your work
+    - **Subject / Keywords** — discipline tags that improve discoverability
+    - **Rights / License** — the open-access licence you wish to apply (e.g. CC BY 4.0)
+    - **Funding information** — grant numbers and funding agency details (optional)
+    - **Related identifiers** — links to related DOIs, URLs, or ISBNs (optional)
+
+    <Tip>
+      The more completely you fill in the metadata form, the more discoverable your work becomes on DataCite Commons. Fields like subject keywords, ORCID iDs, and funding information significantly improve how your work appears in global searches.
+    </Tip>
+  </Step>
+  <Step title="Review and Submit">
+    Before submission, mVedra presents a full preview of your metadata record. Check every field carefully — once a DOI is registered, the identifier itself is permanent. You can update metadata after registration, but the DOI string cannot be changed. When you are satisfied, click **Submit for Approval**. If you want a plagiarism check run at the same time, tick the **Plagiarism Check** box on this screen before submitting. See [Plagiarism Check](/features/plagiarism-check) for details.
+  </Step>
+  <Step title="Receive Your DOI">
+    After your submission passes the approval step, mVedra registers the DOI with DataCite and delivers it to your account dashboard. For individual submissions, this typically takes **under 2 minutes**. Your DOI appears in your account history and is immediately active for citation and sharing.
+  </Step>
+</Steps>
+
+## Understanding the DOI Format
+
+Every DOI mVedra issues follows the standard `10.prefix/suffix` structure defined by the International DOI Foundation:
+
+- **`10`** — the directory indicator, constant for all DOIs
+- **`prefix`** — a number assigned to mVedra as DataCite Consortium Lead (e.g. `10.XXXXX`); this prefix identifies the registrant
+- **`suffix`** — a unique string that identifies your specific work within the prefix namespace
+
+A full DOI looks like: `10.12345/mvedra.2025.001`
+
+When anyone visits `https://doi.org/10.12345/mvedra.2025.001`, the DOI resolution service redirects them to the landing page for your work — wherever it is hosted. This resolution is permanent and globally maintained by DataCite's infrastructure.
+
+<Info>
+  DOIs are permanent by design. Even if your institution's website changes, moves, or goes offline, you can update the URL your DOI resolves to from your mVedra dashboard. The DOI itself never changes.
+</Info>
+
+## What Happens After You Submit
+
+<Accordion title="Approval and issuance">
+  When you click **Submit**, your record enters mVedra's approval queue. For individual submissions from verified accounts, approval is near-instant and automated. For bulk batches submitted by institutions, a department-level approval workflow may apply depending on how your institution has configured its mVedra account. Once approved, mVedra sends the metadata record to DataCite's global registry and the DOI is activated.
+</Accordion>
+
+<Accordion title="Global registration with DataCite">
+  DataCite is the international non-profit that maintains the DOI registry for research data and outputs. When mVedra registers your DOI, your metadata record is written into DataCite's global infrastructure. This means your work is indexed and searchable on [DataCite Commons](https://commons.datacite.org/) — a free, open discovery platform used by researchers worldwide.
+</Accordion>
+
+<Accordion title="Resolution via doi.org">
+  From the moment your DOI is activated, anyone can resolve it at `https://doi.org/your-doi`. No login, no paywall — the resolver simply forwards visitors to your work's landing page. This makes your DOI shareable in emails, papers, posters, and social media as a stable, clickable link.
+</Accordion>
+
+<Accordion title="Discovery on DataCite Commons">
+  Your metadata record — including title, authors, abstract, keywords, and content type — is indexed on DataCite Commons within minutes of registration. Researchers searching DataCite Commons can find your work by keyword, institution, author name, or ORCID iD. This global discoverability is one of the core reasons a DOI is more durable than a plain URL.
+</Accordion>
+
+## Individual vs. Bulk Generation
+
+<CardGroup cols={2}>
+  <Card title="Individual DOI" icon="file">
+    Submit one record at a time through the standard 4-step form. Ideal for researchers registering a new paper, dataset, or dissertation. Typical turnaround from submission to active DOI is **under 2 minutes**.
+  </Card>
+  <Card title="Bulk DOI Generation" icon="layer-group">
+    Submit hundreds of records in a single batch using the bulk upload spreadsheet template. Designed for institutions and publishers with large annual submission volumes. Bulk batches typically complete in **1–2 hours**. See [Bulk Actions](/features/bulk-actions) for a full walkthrough.
+  </Card>
+</CardGroup>
+
+<Note>
+  Bulk upload and department-level approval workflows are available on **Institute Starter** and **Institute Scale** membership plans. Individual and faculty accounts submit one DOI at a time through the standard form. Visit [Membership Plans](/membership/plans) to compare options.
+</Note>
+
+## ORCID Sync
+
+<Note>
+  **Coming soon.** mVedra is building direct ORCID sync so that every DOI you register on mVedra automatically appears on your ORCID profile. When this feature launches, your citation record will update without any manual effort on your part. In the meantime, you can manually add your mVedra-issued DOIs to your ORCID profile using the DOI string from your dashboard.
+</Note>
+
+## Getting Started
+
+If you have not yet created an account, see the [Getting Started guide](/getting-started) for step-by-step account setup. If you want to understand what a DOI is and why it matters before your first submission, read [DOI Basics](/doi-basics). To understand which content type to select during metadata entry, see [Supported Content Types](/features/content-types).

@@ -1,0 +1,161 @@
+---
+title: "Bulk DOI Upload and Download on mVedra"
+sidebarTitle: "Bulk Actions"
+description: "How to submit and download DOIs in bulk on mVedra using the batch upload template — available to institutional and publisher accounts."
+---
+
+Universities and publishers often need to register dozens or hundreds of DOIs at once — at the end of a semester, ahead of a conference, or when digitising an archive of older publications. Doing this one record at a time through the standard submission form would take days. mVedra's bulk actions feature lets you prepare all your records in a single spreadsheet, upload it once, and let the platform process the entire batch in 1–2 hours. Bulk upload, bulk download, and department-level approval workflows are all available on **Institute Starter**, **Institute Scale**, and **Publisher** account types.
+
+<Note>
+  Bulk actions are not available on Individual or Faculty account types. If you are on an individual plan and need to upgrade, visit [Membership Plans](/membership/plans) or speak to your institution's mVedra administrator.
+</Note>
+
+## Who Can Use Bulk Actions
+
+<CardGroup cols={2}>
+  <Card title="Institutional Accounts" icon="university">
+    Colleges and universities on the Institute Starter or Institute Scale plan can submit bulk batches for all affiliated researchers — students, faculty, and departments — from a single admin account. Department approval workflows are available to add a review layer before final submission.
+  </Card>
+  <Card title="Publisher Accounts" icon="book">
+    Publisher accounts support bulk registration of journal articles, conference proceedings, books, and book chapters. Publishers can upload batch files for entire journal issues or conference volumes in one go.
+  </Card>
+</CardGroup>
+
+## Step 1: Download the Bulk Upload Template
+
+mVedra provides an official spreadsheet template that is pre-formatted with the correct column headers and validation rules. Always use the latest version of the template — do not build your own spreadsheet from scratch, as custom formats will fail validation on upload.
+
+To download the template:
+
+1. Log in to your mVedra account and go to **Dashboard → Bulk Actions**.
+2. Click **Download Template**. The file downloads as an `.xlsx` spreadsheet.
+3. Open the file in Microsoft Excel, Google Sheets, or LibreOffice Calc.
+
+<Tip>
+  The template includes a **Notes** tab with descriptions of every column, accepted values for controlled vocabulary fields (such as Resource Type), and examples for common record types. Read it before you start filling in data.
+</Tip>
+
+## Step 2: Fill in the Template
+
+Each row in the spreadsheet represents one DOI record. The template contains both required and optional columns.
+
+### Required Columns
+
+You must fill in every required column for every row. Leaving a required field blank will cause that row to fail validation and be excluded from the batch.
+
+| Column | Description |
+|--------|-------------|
+| `title` | Full title of the work |
+| `creator_name` | Primary author or creator. Use `Last, First` format. For multiple authors, add them in `creator_name_2`, `creator_name_3`, etc. |
+| `publication_year` | The 4-digit year the work was created or published |
+| `resource_type` | One of the 30+ supported content types (e.g. `Journal Article`, `Dataset`, `Dissertation`). Must match the controlled vocabulary exactly — see the Notes tab for the full list. |
+| `publisher` | The institution, journal name, or organisation publishing the work |
+
+### Optional but Recommended Columns
+
+These fields are not required to pass validation, but completing them significantly improves how your records appear in DataCite Commons and other discovery platforms.
+
+| Column | Description |
+|--------|-------------|
+| `description` | Abstract or plain-language summary (up to 4,000 characters) |
+| `subject` | Comma-separated subject keywords |
+| `creator_orcid` | ORCID iD for each author (format: `0000-0000-0000-0000`) |
+| `creator_affiliation` | Institutional affiliation for each author |
+| `rights` | Licence name and URL (e.g. `CC BY 4.0`) |
+| `related_identifier` | A related DOI, URL, ISBN, or ISSN |
+| `funding_funder` | Name of the funding body |
+| `funding_award` | Grant number or award reference |
+| `language` | ISO 639-1 language code (e.g. `en`, `hi`) |
+
+<Warning>
+  The `resource_type` column uses a controlled vocabulary. Values must be spelled exactly as listed in the template's Notes tab (e.g. `Journal Article`, not `journal article` or `JournalArticle`). Incorrect values will fail validation. See [Supported Content Types](/features/content-types) for the full list.
+</Warning>
+
+### Tips for Avoiding Common Errors
+
+<Accordion title="Date formatting">
+  Always use a 4-digit year in the `publication_year` column (e.g. `2024`). Do not enter full dates or text such as `March 2024` — these will fail validation. If the exact year is unknown, use the year the work was digitised or first made available.
+</Accordion>
+
+<Accordion title="Special characters in titles">
+  Titles with special characters — mathematical symbols, non-Latin scripts, or characters like `&`, `<`, `>` — must be entered as plain Unicode text. Do not use HTML entities (e.g. write `&` not `&amp;`). The template handles encoding automatically when you save as `.xlsx`.
+</Accordion>
+
+<Accordion title="Multiple authors">
+  Use the numbered column pairs for additional authors: `creator_name_2`, `creator_orcid_2`, `creator_affiliation_2`, and so on. Do not place multiple author names in a single cell — this will cause the extra authors to be ignored or the row to fail.
+</Accordion>
+
+<Accordion title="Duplicate records">
+  If any row contains a title and author combination that exactly matches a DOI already registered in your account, mVedra will flag it as a potential duplicate during validation. Review the flagged rows before proceeding — you can either remove duplicates or confirm that the record is intentionally new (e.g. a revised edition).
+</Accordion>
+
+<Accordion title="File size and row limits">
+  A single batch upload file can contain up to **1,000 rows**. If your batch is larger, split it into multiple files and submit them sequentially. Each file must be under 10 MB.
+</Accordion>
+
+## Step 3: Upload the Completed Template
+
+Once your spreadsheet is complete:
+
+1. Go to **Dashboard → Bulk Actions → New Batch Upload**.
+2. Click **Choose File** and select your completed `.xlsx` file.
+3. Optionally, enter a **Batch Label** — a short internal name (e.g. `Monsoon 2025 Dissertations`) to help you identify this batch in your history.
+4. Click **Validate & Upload**.
+
+mVedra immediately validates the file:
+
+- Rows that pass validation are queued for processing.
+- Rows with errors are listed in a **Validation Report** on screen with the specific column and error type for each failing row.
+
+<Note>
+  You can download the Validation Report as a CSV, fix the flagged rows in your original spreadsheet, and re-upload a corrected file. You do not have to restart the entire batch — if you prefer, you can also proceed with only the valid rows and submit the corrected rows in a follow-up batch.
+</Note>
+
+## Step 4: Track Batch Status in the Dashboard
+
+After upload, your batch appears in the **Batch History** table under **Bulk Actions**. You can monitor its progress in real time:
+
+| Status | Meaning |
+|--------|---------|
+| **Queued** | Your batch has passed validation and is waiting to enter the processing queue. |
+| **Awaiting Approval** | The batch is pending sign-off from a department approver (if approval workflows are enabled for your account). |
+| **Processing** | mVedra is registering DOIs with DataCite. Bulk batches typically complete in **1–2 hours**. |
+| **Completed** | All valid rows have been processed. DOIs are active and discoverable. |
+| **Completed with Errors** | Processing finished, but some rows could not be registered. Download the error report to see which rows failed and why. |
+
+You will receive an email notification when your batch moves to **Completed** or **Completed with Errors**.
+
+## Department Approval Workflows
+
+Institutional accounts can require that bulk batches pass through a departmental review before DOIs are registered. This is useful when a central library or research office needs to verify metadata quality before records go live on DataCite.
+
+If your institution has enabled approval workflows:
+
+- After you upload and validate a batch, its status moves to **Awaiting Approval** instead of immediately entering the processing queue.
+- The designated department approver receives an email notification with a link to the batch review screen.
+- The approver can **Approve**, **Reject**, or **Request Changes** on individual rows or the entire batch.
+- If changes are requested, you receive a notification and can edit the batch before resubmitting it for approval.
+- Once the approver clicks **Approve**, the batch enters the processing queue automatically.
+
+<Tip>
+  Administrators can configure approval workflows, assign department approvers, and set which submission types require approval from the **Admin Panel → Approval Settings** screen.
+</Tip>
+
+## Bulk Download of Metadata Records
+
+Beyond uploading, you can also download your existing DOI records in bulk — useful for audits, reporting, migrating records to another system, or simply keeping a local backup.
+
+To perform a bulk download:
+
+1. Go to **Dashboard → Bulk Actions → Download Records**.
+2. Use the filters to select a date range, content type, department, or status.
+3. Choose your preferred export format: **CSV** or **JSON** (DataCite schema).
+4. Click **Export**. When the file is ready, a download link appears in the same screen and is also emailed to you.
+
+The exported file includes all metadata fields for each record, including the assigned DOI string, registration date, and current resolution URL.
+
+<Info>
+  Bulk download does not affect your DOIs or metadata in any way — it is a read-only export. The downloaded file is a snapshot of your records at the moment of export.
+</Info>
+
+For questions about managing your institutional account or configuring approval workflows, see the [Admin Guide](/guides/admin) or visit [Membership FAQ](/membership/faq).

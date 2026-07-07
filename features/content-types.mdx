@@ -1,0 +1,135 @@
+---
+title: "Supported Research Content Types on mVedra"
+sidebarTitle: "Content Types"
+description: "The 30+ research content types you can register a DOI for on mVedra — from journal articles and datasets to dissertations, software, and multimedia."
+---
+
+mVedra supports DOI registration for more than 30 distinct research content types — the same controlled vocabulary used across the global DataCite network. Choosing the right content type is not just a formality: it determines how your record is indexed on DataCite Commons, how discovery tools categorise and surface your work, and how citation metrics are attributed. A dataset registered as a `Dataset` is searchable through data-specific filters. A `Software` record can be linked to its associated paper and version history. Getting the content type right from the start means your work reaches the audience that is looking for exactly what you have produced.
+
+<Note>
+  You select the content type during Step 2 (Fill Metadata) of the DOI submission form. If you are doing a bulk upload, the content type goes in the `resource_type` column of the spreadsheet template and must match one of the values listed below exactly. See [Bulk Actions](/features/bulk-actions) for details.
+</Note>
+
+## Why Content Type Selection Matters
+
+<CardGroup cols={2}>
+  <Card title="Discoverability" icon="magnifying-glass">
+    DataCite Commons and other aggregators apply content-type filters to search results. Selecting the correct type ensures your record appears when researchers filter by "Dataset", "Software", "Dissertation", and so on — rather than being buried under the generic "Text" category.
+  </Card>
+  <Card title="Metadata quality" icon="star">
+    Certain content types unlock additional metadata fields specific to that format. For example, selecting `Software` allows you to specify a version number and programming language. Choosing the correct type means richer, more accurate metadata.
+  </Card>
+  <Card title="Citation accuracy" icon="quote-left">
+    Citation managers and academic databases use the content type to format references correctly. A `Conference Paper` is cited differently from a `Journal Article` or a `Dataset`. Accurate typing ensures others can cite your work in the right format without manual correction.
+  </Card>
+  <Card title="Compliance and reporting" icon="clipboard-check">
+    Many funding bodies and institutional repositories require content-type-specific reporting (e.g. separating datasets from publications in grant reports). Correct typing from registration makes this reporting straightforward.
+  </Card>
+</CardGroup>
+
+## Content Types by Category
+
+### Academic Publications
+
+These are the most commonly registered content types on mVedra, covering peer-reviewed and non-peer-reviewed scholarly writing.
+
+| Content Type | When to Use |
+|-------------|-------------|
+| **Journal Article** | A peer-reviewed or non-peer-reviewed article published in an academic journal. The most common content type for faculty and researchers. |
+| **Conference Paper** | A paper presented at and/or published in the proceedings of an academic conference. |
+| **Conference Proceeding** | The entire volume of papers from a conference, rather than an individual paper within it. Use this for the collection; use `Conference Paper` for individual entries. |
+| **Book** | A complete monograph, edited volume, or reference work. |
+| **Book Chapter** | An individual chapter within a book or edited volume. |
+| **Preprint** | A version of a research paper shared publicly before formal peer review and journal publication. |
+| **Peer Review** | A formal review of a research output — for example, a referee report — registered as a citable record in its own right. |
+| **Journal** | The journal publication itself as an entity, distinct from any individual article within it. Typically used by publishers registering a journal's presence rather than a specific issue or article. |
+
+### Research Data
+
+Register your underlying research data to make it independently citable and reusable by other researchers.
+
+| Content Type | When to Use |
+|-------------|-------------|
+| **Dataset** | Structured data files, survey responses, experimental results, statistics, or any collection of data produced or used in research. |
+| **Data Paper** | A scholarly article whose primary purpose is to describe a dataset and how it was produced — distinct from the dataset file itself. |
+| **Collection** | A curated grouping of related resources — for example, a set of datasets, images, or documents that belong together as part of a single study or project. |
+| **Study Registration** | A pre-registered study protocol or research plan submitted before data collection begins. Common in clinical trials and social science research. |
+
+### Grey Literature
+
+Dissertations, reports, and planning documents produced outside traditional commercial publishing channels.
+
+| Content Type | When to Use |
+|-------------|-------------|
+| **Dissertation** | A thesis or dissertation submitted in partial or full fulfilment of the requirements for a university degree. Covers undergraduate projects, postgraduate dissertations, and doctoral theses. |
+| **Report** | A formal document presenting research findings, technical analyses, policy recommendations, or organisational studies. Includes technical reports, white papers, and working papers. |
+| **Output Management Plan** | A data or output management plan describing how research outputs will be collected, stored, shared, and preserved. Often required by funding bodies. |
+| **Project** | A description of a research project as an entity — useful for linking multiple outputs (papers, datasets, software) back to the project that produced them. |
+| **Standard** | A published technical or procedural standard produced by a standards body or working group. |
+| **Text** | Written content that does not fit any more specific category. Use `Text` only when no other type is a better match — for example, for policy documents, manuals, or written resources not covered elsewhere. |
+
+<Tip>
+  Indian universities commonly register student dissertations under **Dissertation**. If the student's work also produced a dataset, register the dataset separately as a **Dataset** and use the `related_identifier` field to link the two DOIs to each other.
+</Tip>
+
+### Media and Creative Works
+
+Visual, audio, and interactive content produced as part of or in support of research.
+
+| Content Type | When to Use |
+|-------------|-------------|
+| **Image** | Photographs, diagrams, figures, charts, maps, illustrations, and other static visual content used in or produced by research. |
+| **Audiovisual** | Video recordings, films, documentaries, educational videos, or multimedia content combining audio and visual elements. |
+| **Sound** | Audio-only recordings — research interviews, oral history recordings, field recordings, lectures, or audio datasets. |
+| **Interactive Resource** | Online content that requires user interaction to be meaningful — simulations, interactive visualisations, web applications, or e-learning modules. |
+| **Event** | A conference, seminar, workshop, or other research event registered as a citable record. Useful for documenting that an event took place and linking outputs (papers, recordings) to it. |
+
+### Software and Computational Tools
+
+Research software, code, and computational environments that are primary outputs in their own right.
+
+| Content Type | When to Use |
+|-------------|-------------|
+| **Software** | Source code, compiled programs, applications, scripts, or any software developed as part of a research project. Register each major release as a separate DOI. |
+| **Computational Notebook** | Interactive notebooks (Jupyter, R Markdown, Observable, etc.) containing executable code, analysis, and narrative — common in data science and reproducible research workflows. |
+| **Workflow** | A defined sequence of computational or analytical steps, often expressed as a pipeline or script, that processes data or produces research outputs. |
+| **Model** | A simulation, mathematical model, statistical model, or conceptual framework produced as a research output. |
+
+<Info>
+  If your research produced both a software tool and a paper describing it, register the software as **Software** and the paper as **Journal Article** or **Preprint**, then link them with the `related_identifier` field. This creates a bidirectional citation link between the two records on DataCite Commons.
+</Info>
+
+### Other Research Outputs
+
+Specialised or physical outputs that do not fit the categories above.
+
+| Content Type | When to Use |
+|-------------|-------------|
+| **Award** | A prize, fellowship, grant, or formal recognition given for research achievement. |
+| **Instrument** | A physical or digital research instrument — laboratory equipment, sensor systems, or measurement tools — registered so that datasets produced by the instrument can be linked back to it. |
+| **Physical Object** | A tangible research object or specimen — for example, a geological core sample, museum artefact, or physical prototype — for which a persistent identifier enables tracking and citation. |
+| **Service** | A research service or infrastructure offering — for example, an online research platform, API, or shared computing resource — registered as a citable entity. |
+
+## Choosing the Right Content Type: Common Scenarios
+
+<Accordion title="I am submitting my PhD thesis">
+  Select **Dissertation**. This applies to all degrees — undergraduate long projects, postgraduate dissertations, MPhil theses, and doctoral (PhD) theses. Do not use `Text` or `Report` for degree-level academic submissions.
+</Accordion>
+
+<Accordion title="My paper was presented at a conference and published in the proceedings">
+  Select **Conference Paper**. This is the correct type for an individual paper that appears within a conference proceedings volume. If you are registering the entire proceedings volume as a single record, use **Conference Proceeding** instead.
+</Accordion>
+
+<Accordion title="I have produced a dataset and want to make it citable">
+  Select **Dataset**. If you have also written a descriptive article about the dataset (explaining how it was collected, its structure, and potential uses), register that article separately as a **Data Paper** and link the two records.
+</Accordion>
+
+<Accordion title="I am uploading research code from my project">
+  Select **Software**. Include the version number in the metadata. If your code is in a Jupyter or R Markdown notebook format, you may prefer **Computational Notebook**, which is specifically designed for that format and signals to discovery tools that the record is executable.
+</Accordion>
+
+<Accordion title="I am not sure which type applies to my work">
+  Start with these questions: Is it primarily written text? → Check the Academic Publications or Grey Literature tables first. Is it data? → Try **Dataset** or **Data Paper**. Is it code? → **Software**, **Computational Notebook**, or **Workflow**. Is it a visual or audio file? → See Media and Creative Works. Still uncertain? Use **Text** as a last resort, but reach out to mVedra support — choosing the right type makes a meaningful difference to discoverability.
+</Accordion>
+
+For a complete guide to the DOI submission process, see [DOI Generation](/features/doi-generation). To register DOIs for many records at once, see [Bulk Actions](/features/bulk-actions).

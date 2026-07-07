@@ -1,0 +1,203 @@
+---
+title: "DOI Basics: What Is a Digital Object Identifier?"
+sidebarTitle: "DOI Basics"
+description: "Understand what a Digital Object Identifier is, how it makes your research permanently findable worldwide, and which content types mVedra supports."
+---
+
+A Digital Object Identifier — or DOI — is a permanent, unique label assigned to a piece of research. Once you register a DOI for your work, it becomes findable, citable, and trackable anywhere in the world, for as long as the identifier exists. mVedra is India's DataCite Consortium Lead, which means when you register a DOI through mVedra, you are using the same globally trusted infrastructure that universities, publishers, and repositories rely on worldwide.
+
+## What Is a DOI?
+
+A DOI is a standardised string of characters that permanently identifies a digital research object. Think of it as a postal address for your research output — except it never becomes outdated, even if you move the content to a different website or server.
+
+Every DOI is made up of two parts separated by a forward slash:
+
+```
+10.prefix/suffix
+```
+
+| Part | What it is | Example |
+|------|-----------|---------|
+| **Prefix** | Assigned to the registrant (your institution or mVedra) by DataCite | `10.1234` |
+| **Suffix** | A unique string that identifies the specific object | `mvedra.2024.001` |
+
+A complete DOI looks like this: `10.1234/mvedra.2024.001`
+
+### How a DOI Resolves
+
+When anyone clicks a DOI link or types it into a browser, the DOI system routes them through the global resolver at **doi.org**:
+
+```
+https://doi.org/10.1234/mvedra.2024.001
+```
+
+The resolver looks up the current URL stored against that DOI and redirects the visitor to your content — whether it lives on your institution's website, an open repository, or a journal platform. The DOI itself never changes; only the target URL needs updating if you ever move the file.
+
+<Note>
+You control the URL that your DOI points to. If your hosting URL changes in the future, you can update the target address in mVedra and the DOI link will continue to work seamlessly for anyone who has already cited or bookmarked it.
+</Note>
+
+## Why Researchers Need DOIs
+
+Without a DOI, your research can be difficult to find, easy to miscite, and hard to track. A DOI solves all three problems.
+
+<CardGroup cols={3}>
+  <Card title="Permanent Discoverability" icon="magnifying-glass">
+    Your work is indexed in DataCite Commons and surfaces in global research search engines immediately after registration.
+  </Card>
+  <Card title="Accurate Citability" icon="quote-left">
+    A single, stable link that other researchers and publications can cite with confidence — no broken URLs, no ambiguous references.
+  </Card>
+  <Card title="Automatic ORCID Sync" icon="id-card">
+    If you have an ORCID iD, your registered DOIs auto-sync to your profile, keeping your publication list current without any manual effort.
+  </Card>
+</CardGroup>
+
+<Tip>
+DOIs increase the visibility and discoverability of your research, making it easier for others to cite and reference your work in academic and professional publications. More citations mean greater research impact.
+</Tip>
+
+## How DOI Registration Works on mVedra
+
+Registering a DOI through mVedra is a four-step process. Individual DOIs are typically activated in under two minutes; bulk submissions complete within one to two hours.
+
+<Steps>
+  <Step title="Upload Your Content">
+    Upload your research paper, dataset, or any supported academic content to mVedra. The platform accepts files across 30+ content types.
+  </Step>
+  <Step title="Fill in Metadata">
+    Provide key information about your work — title, authors, publication year, content type, and other relevant fields. mVedra auto-fills what it can from your document to save time.
+  </Step>
+  <Step title="Review and Submit">
+    Check the metadata for accuracy and submit your DOI request for approval. You can also add a plagiarism check at this step if required.
+  </Step>
+  <Step title="Receive Your DOI">
+    Your DOI is issued upon approval. Individual DOIs are ready in under 2 minutes. Your work is simultaneously indexed in DataCite's global infrastructure.
+  </Step>
+</Steps>
+
+## What Happens After Registration
+
+As soon as mVedra registers your DOI, your metadata is published to the open web through DataCite's infrastructure.
+
+- **DataCite Commons** — your work becomes searchable at [commons.datacite.org](https://commons.datacite.org/), a free global discovery portal used by researchers, institutions, and funders worldwide.
+- **Global indexing** — your metadata propagates to connected research discovery platforms and databases that harvest from DataCite.
+- **ORCID** — if you link your ORCID iD, the DOI and its metadata sync automatically to your ORCID profile.
+- **Citation tracking** — citation counts and analytics become available, so you can monitor the reach and impact of your work over time.
+
+<Info>
+DataCite is one of the world's leading DOI registration agencies, trusted by thousands of institutions globally. Because mVedra is India's DataCite Consortium Lead, your DOIs carry full international recognition from the moment they are issued.
+</Info>
+
+## Permanence: DOIs That Last Forever
+
+One of the most important properties of a DOI is permanence. Unlike a standard web URL, a DOI is designed never to break or expire.
+
+<CardGroup cols={2}>
+  <Card title="The DOI never changes" icon="lock">
+    Once issued, your DOI string — the `10.prefix/suffix` — is permanent. It will continue to resolve correctly for as long as DataCite's global infrastructure exists.
+  </Card>
+  <Card title="Update the URL, not the DOI" icon="arrow-rotate-right">
+    If you move your content to a new server, journal platform, or repository, you simply update the target URL inside mVedra. Every existing citation and link pointing to your DOI continues to work.
+  </Card>
+</CardGroup>
+
+<Warning>
+Never rely on a plain URL alone to make your research citable. URLs break when websites are restructured, servers change, or institutions migrate platforms. A DOI is the only identifier that guarantees your work remains accessible under the same address permanently.
+</Warning>
+
+## DOI Metadata: What Gets Captured and Why It Matters
+
+Every DOI registration captures a structured set of metadata fields. This metadata is what makes your research findable in global search engines, citation tools, and discovery portals — it is just as important as the DOI itself.
+
+<Accordion title="Core metadata fields mVedra captures">
+
+| Field | Description |
+|-------|-------------|
+| **Title** | The full title of the research output |
+| **Creators / Authors** | Names and, optionally, ORCID iDs of all contributors |
+| **Publication Year** | The year the content was first made publicly available |
+| **Content Type** | The category of research output (e.g., Journal Article, Dataset, Dissertation) |
+| **Publisher** | The institution, journal, or platform responsible for making the work available |
+| **Description / Abstract** | A plain-language summary of the work |
+| **Subject / Keywords** | Disciplinary keywords that aid discoverability |
+| **Language** | The primary language of the content |
+| **Rights / License** | Open access licence or usage rights (e.g., CC BY 4.0) |
+| **Related Identifiers** | Links to related DOIs — for example, a dataset linked to the journal article that uses it |
+| **Funding Information** | Grant numbers, funder names, and award details |
+| **Geographic Location** | Relevant for datasets or field research tied to a specific region |
+
+</Accordion>
+
+Rich, accurate metadata directly improves how often your research is discovered, cited, and shared. When you fill in all available fields — especially author ORCID iDs, keywords, and abstracts — your work surfaces higher in search results and is more likely to be cited.
+
+## Supported Content Types
+
+mVedra supports DOI registration for 30+ content types across the full spectrum of scholarly and research output. You are not limited to journal articles — any significant research contribution can receive a permanent identifier.
+
+<Accordion title="View all 30+ supported content types">
+
+<CardGroup cols={3}>
+  <Card title="Audiovisual" icon="film" />
+  <Card title="Award" icon="trophy" />
+  <Card title="Book" icon="book" />
+  <Card title="Book Chapter" icon="bookmark" />
+  <Card title="Collection" icon="layer-group" />
+  <Card title="Computational Notebook" icon="laptop-code" />
+  <Card title="Conference Paper" icon="person-chalkboard" />
+  <Card title="Conference Proceeding" icon="calendar-days" />
+  <Card title="Data Paper" icon="file-lines" />
+  <Card title="Dataset" icon="database" />
+  <Card title="Dissertation" icon="graduation-cap" />
+  <Card title="Event" icon="calendar-check" />
+  <Card title="Image" icon="image" />
+  <Card title="Interactive Resource" icon="hand-pointer" />
+  <Card title="Instrument" icon="microscope" />
+  <Card title="Journal" icon="newspaper" />
+  <Card title="Journal Article" icon="file-pen" />
+  <Card title="Model" icon="cube" />
+  <Card title="Output Management Plan" icon="list-check" />
+  <Card title="Peer Review" icon="magnifying-glass-chart" />
+  <Card title="Physical Object" icon="box" />
+  <Card title="Preprint" icon="file-arrow-up" />
+  <Card title="Project" icon="diagram-project" />
+  <Card title="Report" icon="chart-bar" />
+  <Card title="Service" icon="gear" />
+  <Card title="Software" icon="code" />
+  <Card title="Sound" icon="headphones" />
+  <Card title="Standard" icon="certificate" />
+  <Card title="Study Registration" icon="clipboard-list" />
+  <Card title="Text" icon="align-left" />
+  <Card title="Workflow" icon="arrows-turn-to-dots" />
+  <Card title="Grey Research" icon="scroll" />
+</CardGroup>
+
+**Grey Research** covers dissertations, theses, and student projects — making mVedra particularly well-suited for Indian universities that want to archive and give credit to student-produced research.
+
+</Accordion>
+
+<Tip>
+Not sure which content type applies to your work? When in doubt, use **Text** for written outputs or **Dataset** for data files. You can always reach out to mVedra support for guidance before you submit.
+</Tip>
+
+## Frequently Asked Questions
+
+<Accordion title="Does a DOI improve my citation count?">
+Yes. DOIs increase the discoverability of your research, making it easier for other authors to find, reference, and cite your work. Linking your ORCID iD also means citations are automatically reflected on your public researcher profile, further boosting your academic visibility.
+</Accordion>
+
+<Accordion title="How long does it take to get a DOI?">
+Individual DOI registration through mVedra is near-instant — usually active in under **2 minutes** from the time you submit. Bulk DOI generation for multiple works at once is completed within **1–2 hours**.
+</Accordion>
+
+<Accordion title="What if I move my content to a different URL?">
+You simply update the target URL in your mVedra dashboard. The DOI string itself never changes, so every existing citation, bookmark, and reference will continue to resolve to your content at its new location.
+</Accordion>
+
+<Accordion title="Is my DOI internationally recognised?">
+Yes. mVedra uses DataCite's global DOI registration infrastructure. DataCite is an internationally accredited DOI registration agency, and every DOI issued through mVedra carries the same recognition as one issued by any major university or publisher worldwide.
+</Accordion>
+
+<Accordion title="Can students and individual researchers register DOIs?">
+Yes. mVedra is designed for researchers at every career stage — students, faculty, and independent researchers alike. DOIs issued through mVedra are valid for dissertations, theses, datasets, and any other qualifying research output.
+</Accordion>

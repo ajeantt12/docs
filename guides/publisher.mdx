@@ -1,0 +1,355 @@
+---
+title: "Publisher Guide: Bulk DOI Registration for Journals and Conferences"
+sidebarTitle: "Publishers"
+description: "How journals, conference organizers, and academic publishers register DOIs in bulk on mVedra, with step-by-step instructions for the bulk upload workflow."
+---
+
+Whether you manage a peer-reviewed journal, organise an annual conference, or run an academic press, mVedra gives you a purpose-built workflow for registering DOIs at scale. You can assign identifiers to an entire volume, issue, or conference proceedings in a single submission batch, settle invoices monthly, and receive GST-compliant documentation — all without leaving the mVedra dashboard. This guide walks you through setting up your publisher account, running the bulk upload workflow, and handling the metadata practices that keep your records clean and globally discoverable.
+
+## Who This Guide Is For
+
+<CardGroup cols={2}>
+  <Card title="Journal Editors & Publishers" icon="newspaper">
+    Independent journals and publishing houses that need to register DOIs for articles across issues and volumes on a recurring basis.
+  </Card>
+  <Card title="Conference Organizers" icon="users">
+    Chairs and programme committees assigning DOIs to full proceedings, individual conference papers, and keynote abstracts.
+  </Card>
+  <Card title="Academic Presses & Research Organizations" icon="building-columns">
+    University presses, research institutes, and learned societies publishing books, book chapters, reports, datasets, and standards.
+  </Card>
+  <Card title="Institutional Publishers" icon="landmark">
+    Colleges and universities that operate their own in-house journal or working-paper series and want a separate publisher-tier account.
+  </Card>
+</CardGroup>
+
+<Note>
+  If you represent a college or university seeking institutional DOI registration for students and faculty (rather than a publishing operation), the [Institution Admin Guide](/guides/admin) and the [membership plans](/membership/plans) page are more relevant starting points.
+</Note>
+
+---
+
+## Step 1: Set Up Your Publisher Account
+
+<Steps>
+  <Step title="Navigate to the publisher sign-up page">
+    Go to **[mvedra.com/signup](https://mvedra.com/signup)** and select **Publisher** as your user type. This is a different sign-up flow from the individual researcher registration page at `mvedra.com/register`.
+  </Step>
+  <Step title="Provide your organisation details">
+    Fill in your organisation's legal name, primary contact name, email address, and phone number. You will also be asked for:
+    - **Organisation type** — journal, conference, academic press, research organisation, or other.
+    - **Approximate annual DOI volume** — helps mVedra configure the right account limits for your needs.
+    - **GST number** — required for GST-compliant invoice generation. Have this ready before you begin.
+  </Step>
+  <Step title="Wait for account activation">
+    Publisher accounts go through a brief review before activation. mVedra will email you within one business day to confirm your account is live and provide your publisher prefix — the first segment of every DOI you register (e.g. `10.XXXXX`).
+  </Step>
+  <Step title="Log in and explore your dashboard">
+    Once activated, sign in at **[mvedra.com/login](https://mvedra.com/login)**. Your publisher dashboard gives you access to the bulk upload tool, single DOI submission, DOI management, and billing — all in one place.
+  </Step>
+</Steps>
+
+<Tip>
+  Bookmark your publisher dashboard URL after your first login. Most publishers find it useful to set up a shared inbox or alias (e.g. dois@yourjournal.org) as the account email so that multiple team members receive DOI confirmations and invoices.
+</Tip>
+
+---
+
+## Step 2: Bulk DOI Registration Workflow
+
+The bulk upload workflow is the fastest way to register DOIs for a large set of works — an entire journal issue, a conference proceedings volume, or a book series — in a single operation.
+
+### 2a. Download the Bulk Upload Template
+
+<Steps>
+  <Step title="Open the Bulk DOI tool">
+    From your publisher dashboard, navigate to **DOI Generation → Bulk Upload**. You will see the bulk submission interface along with a link to the official template file.
+  </Step>
+  <Step title="Download the template">
+    Click **Download Template** to save the spreadsheet to your computer. The template is provided in `.xlsx` format and contains one row per DOI, with column headers that match mVedra's required and optional metadata fields.
+
+    <Info>
+      Always download a fresh copy of the template before each submission batch. mVedra occasionally updates the column schema, and submitting an outdated template may cause validation errors.
+    </Info>
+  </Step>
+</Steps>
+
+### 2b. Fill the Template
+
+Open the template in any spreadsheet application (Microsoft Excel, LibreOffice Calc, or Google Sheets). Each row represents one work to be registered. The table below describes every column:
+
+**Required fields**
+
+| Column | Description | Example |
+|--------|-------------|---------|
+| `title` | Full title of the work, including subtitle if any. | `Impact of Microplastics on Freshwater Ecosystems` |
+| `authors` | Semicolon-separated list of authors in "Surname, Given Name" format. | `Sharma, Priya; Rao, Arvind K.` |
+| `content_type` | One of the supported content types (see [Supported Content Types](#supported-content-types)). | `Journal Article` |
+| `publication_date` | Date in `YYYY-MM-DD` format. Use the earliest public availability date. | `2025-03-15` |
+| `abstract` | Brief summary of the work (150–500 words recommended). | *(your abstract text)* |
+| `language` | ISO 639-1 language code. | `en` |
+
+**Strongly recommended fields**
+
+| Column | Description | Example |
+|--------|-------------|---------|
+| `issn` | Journal ISSN (print or online). Required for journal articles. | `2345-6789` |
+| `volume` | Volume number for journal articles. | `12` |
+| `issue` | Issue number for journal articles. | `3` |
+| `page_start` | First page of the article. | `45` |
+| `page_end` | Last page of the article. | `63` |
+| `keywords` | Semicolon-separated subject keywords. | `microplastics; freshwater; pollution` |
+| `url` | Publicly accessible URL for the full text or landing page. | `https://yourjournal.org/article/123` |
+| `license` | License name or SPDX identifier, if open access. | `CC-BY-4.0` |
+
+**Conference-specific fields**
+
+| Column | Description | Example |
+|--------|-------------|---------|
+| `conference_name` | Full official name of the conference. | `5th National Symposium on Environmental Science` |
+| `conference_date` | Date(s) of the conference. | `2025-11-20` |
+| `conference_location` | City and country. | `Bengaluru, India` |
+| `proceedings_title` | Title of the proceedings volume, if different from paper title. | `Proceedings of NSES 2025` |
+
+<Warning>
+  Do not leave required fields blank for any row. Rows with missing required values will fail validation and must be corrected before the batch can proceed. mVedra will flag each failing row with an error code in the upload review screen.
+</Warning>
+
+<Tip>
+  For journal issues, you can mix content types in a single batch — for example, include the journal issue record (`Journal`), individual article records (`Journal Article`), and an editorial (`Text`) all in the same spreadsheet. mVedra processes each row according to its `content_type` value.
+</Tip>
+
+### 2c. Upload the Completed Template
+
+<Steps>
+  <Step title="Return to the Bulk Upload screen">
+    In your publisher dashboard, go to **DOI Generation → Bulk Upload**.
+  </Step>
+  <Step title="Upload your spreadsheet">
+    Click **Choose File**, select your completed template, and then click **Upload**. mVedra parses the file and runs an immediate validation check on all rows.
+  </Step>
+  <Step title="Review validation results">
+    The validation screen lists every row that passed and every row with errors. For each error, mVedra shows the row number, column name, and a plain-language description of the problem (e.g. "Missing required field: publication_date" or "Unrecognised content type: 'Paper'").
+
+    Correct any errors in your spreadsheet and re-upload. You do not need to remove successfully validated rows — mVedra only flags the rows that need fixing.
+  </Step>
+</Steps>
+
+### 2d. Review and Approve the Batch
+
+<Steps>
+  <Step title="Preview the full batch">
+    Once all rows pass validation, mVedra shows you a full preview of the batch — the number of DOIs to be registered, the content types included, and the total cost for the batch at your current per-DOI rate.
+  </Step>
+  <Step title="Confirm the submission">
+    Review the summary, then click **Confirm & Submit**. At this point, mVedra queues the batch for registration with DataCite.
+
+    <Note>
+      If your publisher account has department-level approval workflows enabled, the batch may route to an approver before registration begins. The approver will receive an email notification and can approve, reject, or request changes from their own dashboard view.
+    </Note>
+  </Step>
+</Steps>
+
+### 2e. Bulk DOI Issuance Timeline
+
+Bulk batches are processed asynchronously. Registration typically completes within **1–2 hours** of a confirmed submission, depending on batch size.
+
+When the batch completes:
+- You receive an **email notification** with a summary and a link to download the results file.
+- The results file is a copy of your original spreadsheet with an additional `doi` column populated for every row that was successfully registered.
+- Any rows that failed during registration (rare, but possible for network or DataCite-side reasons) are listed in a separate **Failed Rows** tab with error details.
+
+<Info>
+  You can check real-time batch status at any time by going to **DOI Generation → Bulk Upload → Submission History** in your dashboard.
+</Info>
+
+---
+
+## Step 3: Single DOI Submission
+
+For one-off registrations — an individual article, a late addition to a proceedings volume, or a correction record — you do not need to use the bulk template. Use the standard single-submission form instead.
+
+<Steps>
+  <Step title="Navigate to Generate DOI">
+    From your publisher dashboard, click **Generate DOI → Single Submission**.
+  </Step>
+  <Step title="Upload the content file">
+    Upload the document, dataset, or other file. mVedra can auto-extract some metadata fields from PDFs to speed up the form-filling step.
+  </Step>
+  <Step title="Fill the metadata form">
+    Complete the same fields described in the bulk template section above. For journal articles, be sure to include the ISSN, volume, issue, and page range.
+  </Step>
+  <Step title="Review and submit">
+    Check all fields on the confirmation screen, then submit. Single submissions are issued in **under two minutes** after payment confirmation.
+  </Step>
+</Steps>
+
+---
+
+## Supported Content Types for Publishers {#supported-content-types}
+
+mVedra supports all DataCite resource types. The content types most commonly used by publishers are:
+
+<CardGroup cols={3}>
+  <Card title="Journal Article" icon="file-lines" />
+  <Card title="Journal" icon="newspaper" />
+  <Card title="Conference Paper" icon="microphone" />
+  <Card title="Conference Proceeding" icon="calendar-days" />
+  <Card title="Book" icon="book" />
+  <Card title="Book Chapter" icon="bookmark" />
+  <Card title="Preprint" icon="clock" />
+  <Card title="Report" icon="chart-line" />
+  <Card title="Dataset" icon="database" />
+  <Card title="Standard" icon="certificate" />
+  <Card title="Dissertation" icon="graduation-cap" />
+  <Card title="Software" icon="code" />
+</CardGroup>
+
+You can also assign DOIs to Audiovisual, Image, Sound, Text, Computational Notebook, Data Paper, Model, Output Management Plan, and more. For the complete list, see [Supported Content Types](/features/content-types).
+
+<Tip>
+  Within a single bulk submission batch you can mix multiple content types. For example, a typical journal issue upload might include the parent `Journal` record, all `Journal Article` records for that issue, and one `Peer Review` record per article — all in the same spreadsheet.
+</Tip>
+
+---
+
+## Metadata Best Practices for Journals
+
+Good metadata dramatically improves discoverability on DataCite Commons, Google Scholar, and other indexing services. Follow these practices for journal content:
+
+**Always include the ISSN.** The ISSN ties your articles to the journal record in DataCite and enables journal-level citation aggregation. If your journal has both a print and online ISSN, include both in the appropriate columns.
+
+**Use consistent author name formatting.** Use "Surname, Given Name" throughout all submissions. Inconsistencies (e.g. "A.K. Rao" vs "Rao, Arvind K.") fragment the author's record in citation databases.
+
+**Provide a stable landing-page URL.** The URL you register should resolve to a permanent landing page for the article — not a temporary or session-based URL. If the article is open access, point directly to the full-text PDF or HTML page.
+
+**Register the journal-level DOI first.** If you are registering a new journal on mVedra for the first time, create the parent `Journal` DOI record before submitting any `Journal Article` records. This lets you link articles to their parent journal correctly.
+
+**Use ISO 8601 dates.** All dates in the template should be in `YYYY-MM-DD` format (e.g. `2025-06-01`). For works with only a year or month of publication, use `2025-01-01` for January and `2025-01-01` for year-only — and note the granularity in the `date_type` field if available.
+
+**Include keywords and subject classifications.** Three to seven well-chosen keywords improve AI-powered search results on mVedra and DataCite Commons.
+
+---
+
+## Billing: Monthly Invoice Settlement and GST Invoices
+
+Publisher accounts use a post-pay monthly billing model — you accumulate DOI registrations throughout the month and settle the invoice at the end of the billing cycle.
+
+<CardGroup cols={2}>
+  <Card title="Monthly Settlement" icon="calendar-check">
+    At the end of each calendar month, mVedra generates an itemised invoice for all DOIs registered during that period. You settle the invoice by the due date via bank transfer, NEFT/RTGS, or other agreed payment method.
+  </Card>
+  <Card title="GST-Compliant Invoices" icon="receipt">
+    Every invoice includes a valid GST number and all statutory line items required for business accounting, reimbursement claims, and official expense records in India.
+  </Card>
+</CardGroup>
+
+<Info>
+  All amounts are billed and payable in Indian Rupees (₹). If your organisation requires a formal purchase order process, contact mVedra support to arrange PO-based billing before your first submission.
+</Info>
+
+**Payment methods accepted for publishers:**
+- Bank Transfer (NEFT / RTGS / IMPS)
+- UPI (for smaller batch invoices)
+- Credit / Debit Card
+
+For questions about publisher pricing tiers, volume discounts, or custom billing arrangements, see the [membership plans](/membership/plans) page or [contact mVedra](https://mvedra.com/contact).
+
+---
+
+## Plagiarism Check for Submitted Documents
+
+Publishers can opt into DrillBit-powered plagiarism checking for any submission — bulk or single — directly within the mVedra workflow.
+
+### Enabling plagiarism checks for a bulk batch
+
+In the bulk upload review screen, tick **Enable Plagiarism Check for this batch** before confirming your submission. mVedra will run a check on every document in the batch and deliver individual reports to your dashboard.
+
+### Enabling plagiarism checks for a single submission
+
+On the single-submission form, tick the **Plagiarism Check** checkbox before clicking **Submit**.
+
+### What publishers receive
+
+<CardGroup cols={2}>
+  <Card title="Per-Document Similarity Reports" icon="chart-bar">
+    A detailed source-by-source similarity breakdown for each submitted document, with percentage scores and matched content highlights.
+  </Card>
+  <Card title="AI-Generated Text Detection" icon="robot">
+    Flags sections of a document where AI-generated text is likely present, with confidence scoring — useful for editorial integrity workflows.
+  </Card>
+  <Card title="Grammar Quality Report" icon="spell-check">
+    Automated language and grammar quality assessment to help editors identify documents that need copyediting before publication.
+  </Card>
+  <Card title="Document Quality Analysis" icon="file-check">
+    An overall quality score covering structure, originality, and language — gives editors a quick integrity summary before peer review.
+  </Card>
+</CardGroup>
+
+All reports are available in your publisher dashboard under **Plagiarism Reports** and can be downloaded as PDFs to share with authors or editorial board members. For full details on pricing per document, see [Plagiarism Check](/features/plagiarism-check).
+
+---
+
+## Department-Level Approval Workflows (Optional)
+
+If your organisation has multiple editorial teams or departments, mVedra supports optional approval routing before DOIs are registered.
+
+When this feature is enabled:
+- Submissions from any team member are held in a **Pending Approval** queue.
+- A designated approver (e.g. chief editor or DOI coordinator) receives an email notification for each pending batch or single submission.
+- The approver can **approve**, **reject**, or **send back for revision** from their dashboard view.
+- Only approved submissions proceed to registration.
+
+<Info>
+  Department-level approval workflows are set up by the mVedra support team during account onboarding. Contact support if you would like to enable or modify approval routing for your account.
+</Info>
+
+---
+
+## Frequently Asked Questions
+
+<AccordionGroup>
+  <Accordion title="How many DOIs can I submit in a single bulk batch?">
+    There is no hard upper limit on batch size, but very large batches (500+ rows) may take closer to the two-hour upper end of the processing window. For extremely large volumes, consider splitting into multiple batches of 200–300 rows for easier error management.
+  </Accordion>
+  <Accordion title="Can I update metadata for a DOI after it has been issued?">
+    Yes. Open the DOI record in your dashboard under **My DOIs**, click **Edit Metadata**, update the relevant fields, and save. The update is propagated to DataCite automatically. The DOI string itself never changes.
+  </Accordion>
+  <Accordion title="What happens if some rows in my batch fail validation?">
+    mVedra will not register any DOIs until all rows pass validation. Fix the flagged rows in your spreadsheet and re-upload. Rows that already passed are remembered, so you can upload just the corrected rows if your spreadsheet editor supports filtering.
+  </Accordion>
+  <Accordion title="Can one publisher account handle multiple journals?">
+    Yes. A single publisher account can manage DOI registration for multiple journals, conference series, or publication venues. You will share one publisher prefix across all publications, and can distinguish them using the parent/child DOI relationship (e.g. linking article DOIs to their parent journal DOI).
+  </Accordion>
+  <Accordion title="When will I receive my GST invoice?">
+    Invoices are generated on the first business day after the end of each billing month and emailed to the account's registered address. You can also download past invoices at any time from **Billing → Invoice History** in your dashboard.
+  </Accordion>
+  <Accordion title="Do you offer bulk discounts on per-DOI rates?">
+    Yes. Publisher plans include volume-based pricing. For details on your current rate tier and thresholds for additional discounts, see the [membership plans](/membership/plans) page or speak to the mVedra sales team via the [contact page](https://mvedra.com/contact).
+  </Accordion>
+</AccordionGroup>
+
+---
+
+## Next Steps
+
+<CardGroup cols={2}>
+  <Card title="Bulk Actions Overview" icon="layer-group" href="/features/bulk-actions">
+    A technical deep-dive into the bulk upload template schema, field validations, and error codes.
+  </Card>
+  <Card title="Supported Content Types" icon="list" href="/features/content-types">
+    The complete list of all 30+ content types available for DOI registration on mVedra.
+  </Card>
+  <Card title="Membership & Plans" icon="star" href="/membership/plans">
+    Compare publisher pricing tiers, understand volume discounts, and review what is included at each level.
+  </Card>
+  <Card title="Plagiarism Check" icon="shield-check" href="/features/plagiarism-check">
+    Full details on the DrillBit integration, per-document pricing, and report interpretation.
+  </Card>
+  <Card title="Billing & Invoices" icon="file-invoice" href="/membership/billing">
+    How monthly settlement works, how to download invoices, and how to set up PO-based billing.
+  </Card>
+  <Card title="DOI Basics" icon="circle-info" href="/doi-basics">
+    Understand DOI permanence, metadata standards, and how DataCite registration works.
+  </Card>
+</CardGroup>

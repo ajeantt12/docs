@@ -1,0 +1,377 @@
+---
+title: "Institution Admin Guide: Manage Your mVedra Membership"
+sidebarTitle: "Admins"
+description: "How institution administrators set up mVedra, manage users, configure approval workflows, track DOI credits, and handle billing for their college or university."
+---
+
+As an institution admin on mVedra, you are the central point of control for your college or university's DOI programme. You approve or reject DOI requests from students and faculty, allocate credits, manage department structures, and keep the institution's billing in order. This guide walks you through every aspect of the admin role — from first-time account setup through to annual renewal — so you can run a smooth, fully-funded DOI workflow for your campus.
+
+<Note>
+  This guide is for institution admins only. If you are a student or faculty member, see the [Student Guide](/guides/student) or [Faculty Guide](/guides/faculty) instead.
+</Note>
+
+---
+
+## 1. Setting Up Your Institution Account
+
+Before your students and faculty can generate DOIs under your institution's umbrella, you need to register the institution and choose a membership plan.
+
+<Steps>
+  <Step title="Go to the sign-up page">
+    Navigate to [mvedra.com/signup](https://mvedra.com/signup) and select **Institution** as your account type.
+  </Step>
+  <Step title="Enter institution details">
+    Fill in your institution's legal name, city, state, and affiliation type (university, autonomous college, deemed university, etc.). These details appear on GST invoices and on DOI metadata registered under your account, so make sure they are accurate.
+  </Step>
+  <Step title="Choose a membership plan">
+    Select the plan that matches your enrolled student count:
+
+    <CardGroup cols={2}>
+      <Card title="Institute Starter" icon="graduation-cap">
+        **₹5,999 / year** — For colleges with under 2,500 enrolled students.
+        Includes **300 free DOIs** per year. Plagiarism checking add-on available at ₹1,999/year (10 free checks).
+      </Card>
+      <Card title="Institute Scale" icon="building-columns">
+        **₹11,999 / year** — For larger institutions with 2,500+ enrolled students.
+        Includes **500 free DOIs** per year. Plagiarism checking add-on available at ₹2,999/year (15 free checks).
+      </Card>
+    </CardGroup>
+
+    Not sure which plan fits? See the full comparison on the [Plans & Membership](/membership/plans) page.
+  </Step>
+  <Step title="Complete payment">
+    Pay the annual membership fee in INR via UPI, credit/debit card, or bank transfer. You receive a GST-compliant invoice immediately after payment is confirmed.
+  </Step>
+  <Step title="Activate your admin dashboard">
+    Once payment clears, your admin dashboard becomes active. Your free DOI credit balance is loaded automatically (300 for Starter, 500 for Scale), and you can begin inviting users.
+  </Step>
+</Steps>
+
+<Tip>
+  Keep a note of the registered email address and GSTIN you used during sign-up — these are locked to your account and appear on all tax invoices.
+</Tip>
+
+---
+
+## 2. Inviting and Managing Users
+
+Your students and faculty must be linked to your institution's mVedra account before they can submit DOI requests or benefit from your institution's credit pool.
+
+### Adding individual users
+
+<Steps>
+  <Step title="Open User Management">
+    From your admin dashboard, go to **Users → Add User**.
+  </Step>
+  <Step title="Enter user details">
+    Enter the user's name, institutional email address, role (Student or Faculty), and department. mVedra sends them an invitation email with a link to set up their account.
+  </Step>
+  <Step title="Confirm affiliation">
+    Once the user accepts the invitation and logs in, their account is automatically affiliated with your institution. They appear in your user list with a **Linked** status.
+  </Step>
+</Steps>
+
+### Managing existing users
+
+In the **Users** section of your dashboard you can:
+
+- **Search and filter** by name, department, or role.
+- **Edit** a user's department or role if they transfer or change status.
+- **Deactivate** a user who has left the institution — their existing DOIs remain valid but they can no longer submit new requests under your account.
+- **Re-activate** a previously deactivated user if they return.
+
+<Warning>
+  Deactivating a user does not delete their registered DOIs. DOIs are permanent — they remain in the global DataCite registry and continue resolving to the deposited metadata.
+</Warning>
+
+### Organising users by department
+
+Go to **Settings → Departments** to create and name departments that reflect your institution's structure (e.g., Department of Computer Science, School of Management). Assign users to departments when you add them, or update their department at any time. Department structure is important for configuring approval workflows in the next section.
+
+---
+
+## 3. Configuring Department Approval Workflows
+
+By default, every DOI request submitted by a student or faculty member under your institution is routed to you for approval. You can delegate approval to department-level reviewers (HODs) or simplify the workflow for trusted departments.
+
+<Steps>
+  <Step title="Go to Approval Settings">
+    Navigate to **Settings → Approval Workflows** in your admin dashboard.
+  </Step>
+  <Step title="Choose a workflow per department">
+    For each department, select one of three modes:
+
+    | Mode | How it works |
+    |---|---|
+    | **Admin approval** | Every request comes directly to you before a DOI is issued. |
+    | **HOD approval** | Requests go to the designated Head of Department first; you receive an escalation only if the HOD does not act within the configured time window. |
+    | **Auto-approve** | DOIs are issued immediately upon submission, with no manual review step. Recommended only for faculty in departments with established research output. |
+  </Step>
+  <Step title="Assign HODs">
+    If you choose HOD approval for a department, select the faculty member who acts as HOD. They receive an email notification for each pending request and can approve or reject from their own dashboard view.
+  </Step>
+  <Step title="Set escalation timers (optional)">
+    Configure how long (in days) a request can sit with an HOD before it escalates to admin. This prevents requests from going stale when an HOD is unavailable.
+  </Step>
+  <Step title="Save and publish">
+    Click **Save Workflow**. The new rules apply immediately to all new submissions from that department.
+  </Step>
+</Steps>
+
+<Info>
+  Approval workflows do not affect bulk uploads submitted by the admin directly — those are approved at the point of upload. See [Section 6](#6-using-bulk-upload) for details.
+</Info>
+
+---
+
+## 4. Managing DOI Credits
+
+Your institution's free credit balance and any purchased top-up credits are tracked in real time in the admin dashboard. You also control who pays when a request falls outside the free credit allocation.
+
+### Monitoring your credit balance
+
+Go to **Credits** in the dashboard to see:
+
+- **Free credits remaining** — unused portion of your annual allocation (300 or 500).
+- **Purchased credits remaining** — any top-up credits your institution has pre-funded.
+- **Credits used this cycle** — total DOIs issued since your last renewal date.
+
+<Tip>
+  Set a low-balance alert under **Credits → Notifications** so you receive an email when free credits drop below a threshold you choose. This gives you time to top up before your team hits the pay-per-DOI rate.
+</Tip>
+
+### Topping up credits
+
+<Steps>
+  <Step title="Go to Credits → Buy Credits">
+    Select the number of additional DOI credits you want to purchase. Each credit costs **₹60**.
+  </Step>
+  <Step title="Complete payment">
+    Pay via UPI, card, or bank transfer. Credits are added to your institution balance instantly on payment confirmation.
+  </Step>
+  <Step title="Verify the new balance">
+    Return to the **Credits** overview to confirm the purchased credits appear in **Purchased credits remaining**.
+  </Step>
+</Steps>
+
+### Configuring who pays for each DOI
+
+You control whether each DOI is charged against the institution's credit pool or billed to the individual researcher.
+
+In **Settings → Billing Mode**, choose from:
+
+<CardGroup cols={2}>
+  <Card title="Institution Pays (Credits)" icon="building">
+    DOIs are deducted from the institution's free or purchased credit balance. Researchers pay nothing individually. Best for institutions that want to fully fund their researchers' publishing costs.
+  </Card>
+  <Card title="Researcher Pays" icon="user">
+    When institution credits are exhausted, the individual student or faculty member is billed ₹60 per DOI at the time of creation. Institution credits are still consumed first while available.
+  </Card>
+</CardGroup>
+
+You can also override the billing mode at the department level — for example, fund faculty DOIs from institution credits while having students pay individually.
+
+---
+
+## 5. Approving Pending DOI Requests
+
+When a student or faculty member submits a DOI request that requires admin (or escalated HOD) approval, you receive an email notification. You can act directly from the email or from the dashboard.
+
+<Steps>
+  <Step title="Open the Approvals queue">
+    Go to **Approvals → Pending** in your dashboard. Each pending request shows the submitter's name, department, content type, title, and submission date.
+  </Step>
+  <Step title="Review the submission">
+    Click on any request to expand its full metadata: title, authors, abstract, content type, and — if the researcher opted in — a DrillBit plagiarism report. Verify that the submission belongs to your institution and meets your research output standards.
+  </Step>
+  <Step title="Approve or reject">
+    - Click **Approve** to issue the DOI immediately. The researcher receives a confirmation email with their new DOI.
+    - Click **Reject** and enter a brief reason. The researcher is notified and can revise and resubmit.
+  </Step>
+  <Step title="Bulk actions on the queue">
+    Select multiple requests using the checkboxes and choose **Approve Selected** or **Reject Selected** to act on several submissions at once. Use this when processing a high-volume batch at the end of a semester.
+  </Step>
+</Steps>
+
+<Note>
+  Approved DOIs are registered with DataCite and become globally discoverable through [DataCite Commons](https://commons.datacite.org/) within minutes of approval. Rejection does not consume any credits.
+</Note>
+
+---
+
+## 6. Using Bulk Upload
+
+Bulk upload lets you register large numbers of DOIs in a single operation — ideal for processing an entire department's thesis submissions, conference papers, or dataset collections in one go.
+
+### Downloading the template
+
+<Steps>
+  <Step title="Navigate to Bulk Actions">
+    Go to **Bulk Actions → Download Template** in your dashboard.
+  </Step>
+  <Step title="Choose a content type">
+    Select the content type that best describes the batch (e.g., Dissertation, Journal Article, Dataset). mVedra generates a CSV template with the correct metadata columns for that type.
+  </Step>
+  <Step title="Save the template">
+    Download the CSV file. Open it in Excel, Google Sheets, or any spreadsheet application.
+  </Step>
+</Steps>
+
+### Filling in the template
+
+Each row in the template represents one research output. Required columns include:
+
+- **Title** — full title of the work
+- **Author(s)** — semicolon-separated list in "Last, First" format
+- **Publication Year** — four-digit year
+- **Resource Type** — must match the content type you selected
+- **URL** — the landing page URL where the content is accessible
+
+Optional columns include abstract, keywords, ORCID IDs, funding information, and language. Leaving optional columns blank is fine — you can enrich metadata later.
+
+<Warning>
+  Do not change the column headers in the template. mVedra's importer relies on exact header names; any modification will cause the upload to fail.
+</Warning>
+
+### Uploading the completed batch
+
+<Steps>
+  <Step title="Go to Bulk Actions → Upload Batch">
+    Click **Choose File**, select your completed CSV, and click **Upload**.
+  </Step>
+  <Step title="Review the validation report">
+    mVedra validates every row before processing. The validation report flags any rows with missing required fields or formatting errors. Correct errors in your CSV and re-upload if needed.
+  </Step>
+  <Step title="Confirm and submit">
+    Once validation passes, review the row count and estimated credit cost, then click **Confirm Upload**. Bulk DOI generation typically completes within 1–2 hours.
+  </Step>
+</Steps>
+
+### Tracking batch status
+
+Go to **Bulk Actions → Batch History** to see all past uploads. Each batch entry shows:
+
+- Submission timestamp
+- Total rows submitted
+- DOIs successfully registered
+- Rows with errors (downloadable as a CSV for easy correction)
+- Processing status: **Queued**, **Processing**, **Complete**, or **Partial**
+
+You receive an email summary when the batch finishes processing.
+
+<Tip>
+  For very large batches (hundreds of rows), split your CSV into smaller files of 50–100 rows each. Smaller batches process faster and make it easier to isolate errors.
+</Tip>
+
+---
+
+## 7. Managing the Plagiarism Checking Add-on
+
+mVedra integrates with DrillBit for one-click plagiarism checking directly within the DOI submission workflow. As admin, you activate the add-on, monitor usage, and manage the annual allocation.
+
+### Activating the add-on
+
+<Steps>
+  <Step title="Go to Add-ons → Plagiarism Checking">
+    From your dashboard, navigate to **Add-ons** and select **Plagiarism Checking (DrillBit)**.
+  </Step>
+  <Step title="Select your tier and pay">
+    The add-on pricing depends on your membership plan:
+
+    | Plan | Annual fee | Free checks included | Per-check rate after |
+    |---|---|---|---|
+    | Institute Starter | ₹1,999/year | 10 | ₹150 per check |
+    | Institute Scale | ₹2,999/year | 15 | ₹150 per check |
+
+    Complete the payment to activate the add-on for your institution.
+  </Step>
+  <Step title="Confirm activation">
+    Once active, the **Plagiarism Check** option becomes visible on the DOI submission form for all users linked to your institution.
+  </Step>
+</Steps>
+
+### How checks work for your users
+
+When a student or faculty member ticks the **Plagiarism Check** option during DOI submission, mVedra automatically submits their document to DrillBit. The full report — including a similarity percentage, source-by-source breakdown, AI-generated text detection, and grammar quality analysis — is delivered to both the submitter's account and your admin dashboard.
+
+Plagiarism checks are deducted from your institution's annual allocation first. After the free checks are exhausted, each additional check costs ₹150, billed to your institution account (or the individual researcher, depending on your billing mode setting).
+
+### Monitoring check usage
+
+In **Add-ons → Plagiarism Checking → Usage**, you can see:
+
+- Free checks remaining in the current cycle
+- Total checks conducted this year
+- Per-user breakdown of checks used
+- Individual report links for every check run under your account
+
+<Info>
+  Plagiarism reports are stored in your admin dashboard for the duration of your active membership. You can access and download them at any time for internal review or accreditation purposes.
+</Info>
+
+---
+
+## 8. Viewing and Downloading Invoices
+
+mVedra generates GST-compliant invoices for every payment made under your institution account — membership fees, credit top-ups, add-on purchases, and any per-DOI charges.
+
+<Steps>
+  <Step title="Go to Billing → Invoices">
+    Your full invoice history is listed in reverse chronological order. Each entry shows the invoice number, date, description, amount (excluding GST), GST amount, and total.
+  </Step>
+  <Step title="Download an invoice">
+    Click the **Download PDF** icon next to any invoice to save a GST-compliant PDF to your device. You can use this for internal accounting, reimbursement claims, or NAAC/accreditation documentation.
+  </Step>
+  <Step title="Monthly settlement">
+    If your institution prefers to settle costs monthly rather than paying per transaction, contact the mVedra team via [mvedra.com/contact](https://mvedra.com/contact) to arrange a monthly invoice cycle. Under monthly settlement, all charges for the calendar month are consolidated into a single invoice issued at the start of the following month.
+  </Step>
+</Steps>
+
+<Note>
+  All prices on mVedra are in Indian Rupees (₹). Invoices include your institution's GSTIN and mVedra's GSTIN and are valid for input tax credit claims.
+</Note>
+
+---
+
+## 9. Renewing Your Membership
+
+mVedra memberships run for one year from the date of activation. You receive renewal reminders by email 30 days and 7 days before your membership expires.
+
+<Steps>
+  <Step title="Check your renewal date">
+    Go to **Settings → Membership** to see your current plan, activation date, and expiry date.
+  </Step>
+  <Step title="Initiate renewal">
+    Click **Renew Membership**. Your current plan is pre-selected, but you can switch tiers at renewal time — for example, upgrading from Starter to Scale if your enrolment has grown past 2,500 students.
+  </Step>
+  <Step title="Complete payment">
+    Pay the annual membership fee. Your new free DOI credit allocation (300 or 500) is loaded immediately, and your expiry date advances by one year from the renewal date.
+  </Step>
+  <Step title="Confirm carry-over credits (if applicable)">
+    Unused purchased (top-up) credits roll over to the new membership year. Unused free credits from the prior year do not carry over — they reset to your plan's standard annual allocation.
+  </Step>
+</Steps>
+
+<Warning>
+  If your membership lapses, your users lose the ability to submit new DOI requests under the institution account until renewal is complete. All previously registered DOIs remain valid and publicly accessible — they are not affected by a lapsed membership.
+</Warning>
+
+<Tip>
+  Use the **Usage Reports** section (under **Reports → Annual Summary**) before renewal to review the previous year's DOI volume, credit consumption, and researcher activity. This helps you decide whether to switch plans or purchase an opening credit top-up for the new year.
+</Tip>
+
+---
+
+## Next Steps
+
+<CardGroup cols={3}>
+  <Card title="Plans & Membership" icon="credit-card" href="/membership/plans">
+    Compare plan features and understand what is included in your tier.
+  </Card>
+  <Card title="Bulk Actions" icon="table" href="/features/bulk-actions">
+    Detailed reference for the bulk upload template format and supported fields.
+  </Card>
+  <Card title="Plagiarism Checking" icon="magnifying-glass" href="/features/plagiarism-check">
+    Learn more about DrillBit reports, AI detection, and how to interpret similarity scores.
+  </Card>
+</CardGroup>

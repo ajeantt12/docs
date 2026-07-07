@@ -1,0 +1,160 @@
+---
+title: "Billing and Payments on mVedra: INR, UPI, and Invoices"
+sidebarTitle: "Billing"
+description: "Everything about paying for mVedra services — accepted payment methods, GST-compliant invoices, DOI credit top-ups, and monthly settlement for institutions."
+---
+
+mVedra keeps billing straightforward: all charges are in Indian Rupees, payment methods are familiar to Indian institutions and researchers, and every transaction generates a GST-compliant invoice you can use for official reimbursement or accounting. This page covers everything from how to pay your annual membership fee to understanding when and how DOI charges appear on your account.
+
+## Accepted Payment Methods
+
+All mVedra payments are processed in **INR (₹)**. No foreign currency conversion is required.
+
+<CardGroup cols={3}>
+  <Card title="UPI" icon="mobile">
+    Pay instantly using any UPI-enabled app (GPay, PhonePe, Paytm, BHIM, and others). Recommended for quick individual payments.
+  </Card>
+  <Card title="Credit / Debit Cards" icon="credit-card">
+    All major Visa, Mastercard, and RuPay cards are accepted. 3D Secure authentication applies where required by your bank.
+  </Card>
+  <Card title="Bank Transfer (NEFT/RTGS)" icon="building-columns">
+    Preferred for large institutional payments. Transfer directly to mVedra's bank account using the details provided on your invoice. Suitable for purchase-order workflows.
+  </Card>
+</CardGroup>
+
+<Note>
+  International payment methods (foreign cards, PayPal, wire transfers in foreign currency) are not currently supported. All amounts are billed and settled in INR only.
+</Note>
+
+## GST-Compliant Invoices
+
+mVedra generates a GST-compliant tax invoice for every payment — including annual membership fees, DOI credit top-ups, plagiarism check add-on fees, and per-DOI charges settled institutionally.
+
+Each invoice includes:
+
+- mVedra's GSTIN and registered business address
+- Your institution's or individual's name and GSTIN (if provided at registration)
+- Line-item breakdown of the charges (membership, add-ons, DOI credits)
+- Applicable GST amount (CGST + SGST or IGST depending on your state)
+- Invoice date, invoice number, and payment reference
+
+**How to download your invoices:**
+
+<Steps>
+  <Step title="Log in to your dashboard">
+    Go to [mvedra.com/login](https://mvedra.com/login) and sign in with your admin or billing-role account.
+  </Step>
+  <Step title="Open Billing settings">
+    Navigate to **Settings → Billing & Invoices** from the left sidebar.
+  </Step>
+  <Step title="Download the invoice">
+    Find the transaction you need in the invoice history table and click **Download PDF**. Invoices are available as soon as the payment is confirmed.
+  </Step>
+</Steps>
+
+<Tip>
+  If your institution requires your GSTIN to appear on invoices, make sure you enter it during signup or under **Settings → Institution Profile** before completing payment. You can update it later, but already-issued invoices cannot be retroactively amended.
+</Tip>
+
+## Monthly Invoice Settlement for Institutions
+
+Individual per-DOI charges of ₹60 can add up across a busy semester. Rather than triggering a separate payment for each DOI, mVedra offers **monthly settlement** for institutions on either institute plan.
+
+With monthly settlement enabled:
+
+- All institution-absorbed DOI charges (and plagiarism check charges, if applicable) accumulate in your account throughout the month.
+- On the first business day of the following month, mVedra issues a consolidated invoice for the total amount due.
+- You pay the invoice via bank transfer, UPI, or card — whichever your accounts team prefers.
+
+<Note>
+  Monthly settlement covers only charges that your institution has configured to absorb. Charges that students or faculty pay directly at DOI creation are collected at the point of use and do not appear on your institutional settlement invoice.
+</Note>
+
+To enable monthly settlement, go to **Settings → Billing → Settlement Frequency** and select **Monthly**. Contact [support](https://mvedra.com/contact) if you need help switching modes mid-cycle.
+
+## Understanding Your DOI Credit Balance
+
+Your free DOI credits are activated as soon as your membership payment clears. You can monitor your balance at any time:
+
+- **Dashboard home** — A credit balance widget shows your remaining free DOIs and total DOIs registered this year.
+- **Reports → DOI Usage** — A detailed breakdown by department, user, and date.
+
+<Info>
+  Free DOI credits in the 2026 allocation do not roll over. Any unused credits from your 2026 quota expire at the end of the membership year and are not refundable or transferable.
+</Info>
+
+## Topping Up DOI Credits
+
+When your free DOI quota runs out, you have two options:
+
+1. **Pay per DOI at creation** — If your institution uses the student-paid or faculty-paid mode, each user pays ₹60 at the point of DOI creation. No admin action is required; the payment is collected in real time.
+2. **Purchase a credit block** — Admins can pre-purchase a block of additional DOI credits from **Settings → Billing → Buy Credits**. This is useful if you want to maintain institutional control over DOI budgets and avoid individual payments.
+
+<Steps>
+  <Step title="Go to Buy Credits">
+    In your admin dashboard, navigate to **Settings → Billing → Buy Credits**.
+  </Step>
+  <Step title="Choose a credit quantity">
+    Enter the number of additional DOIs you want to pre-purchase. Each credit costs ₹60.
+  </Step>
+  <Step title="Complete payment">
+    Pay via UPI, card, or bank transfer. Credits are added to your balance immediately upon payment confirmation.
+  </Step>
+  <Step title="Download your invoice">
+    A GST-compliant invoice for the credit purchase is available in your invoice history right away.
+  </Step>
+</Steps>
+
+## Per-DOI Charges: When and Who Pays
+
+The ₹60 per-DOI charge applies to every DOI generated after your free quota is exhausted. Here is how the charge flows depending on your institution's configuration:
+
+| Payment mode | When the charge occurs | Who pays |
+|---|---|---|
+| **Student-paid / Faculty-paid** | At the moment the researcher clicks "Generate DOI" | The individual researcher, via UPI or card |
+| **Institution credits** | At the moment of DOI generation, deducted from pre-purchased credit balance | Your institution (pre-paid) |
+| **Monthly settlement** | Accumulated during the month, invoiced on the 1st of the following month | Your institution |
+
+Your admin can set the default payment mode globally and override it per department. Refer to the [Admin Guide](/guides/admin) for step-by-step configuration.
+
+<Warning>
+  If your institution's credit balance reaches zero and no payment mode is configured for individual researchers, DOI generation will be paused for that department until credits are topped up or a payment mode is enabled. Configure your preferred fallback mode in advance to avoid interruption.
+</Warning>
+
+## Plagiarism Check Charges
+
+Plagiarism check charges follow a similar structure to DOI charges:
+
+- **Free checks included** — 10 per year on Institute Starter; 15 per year on Institute Scale (when the add-on is purchased).
+- **Per-check rate after the free quota** — ₹150 per document check.
+- Charges are applied at the moment a check is submitted.
+- If your institution has monthly settlement enabled, plagiarism check overages are included in the monthly consolidated invoice.
+
+<Info>
+  Plagiarism checks are powered by DrillBit and are only available if your institution has purchased the Plagiarism Checking Add-on (₹1,999/year for Starter; ₹2,999/year for Scale). You can add it at signup or at any time from **Settings → Add-ons**.
+</Info>
+
+See the [Plagiarism Check feature page](/features/plagiarism-check) for a full description of what each check delivers.
+
+## Annual Membership Renewal
+
+Your membership renews annually on the anniversary of your activation date. Before your renewal date:
+
+- mVedra sends a reminder email to your registered billing contact **30 days** and **7 days** before renewal.
+- You can review and update your payment method, plan tier, and add-ons before the renewal charge is applied.
+- Renewal is charged automatically if a card is on file; for bank transfer, an advance invoice is issued for manual payment.
+
+<Tip>
+  If you want to upgrade from Institute Starter to Institute Scale at renewal, or add the plagiarism checking add-on, navigate to **Settings → Billing → Plan** before your renewal date. The new pricing takes effect from your next billing cycle.
+</Tip>
+
+## Refunds and Cancellations
+
+mVedra's refund and cancellation policy for membership fees and add-ons is not yet publicly documented for the pre-launch period. If you have concerns about a charge or need to discuss a cancellation, contact the mVedra support team directly:
+
+- **Email support:** Available via [mvedra.com/contact](https://mvedra.com/contact)
+- **Priority support (IST business hours):** Available to all institute plan members via your dashboard
+
+<Note>
+  Per-DOI charges and per-check plagiarism charges are consumption-based and are generally non-refundable once the DOI has been registered or the report has been delivered. Contact support promptly if you believe a charge was applied in error.
+</Note>

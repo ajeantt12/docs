@@ -1,0 +1,74 @@
+{
+  "projectType": "saas",
+  "projectName": "mVedra",
+  "projectDescription": "India's DOI consortium platform that helps researchers, institutions, and publishers generate, manage, and globally index Digital Object Identifiers through DataCite.",
+  "theme": "almond",
+  "primaryColor": "#848c8e",
+  "lightColor": "#11161e",
+  "darkColor": "#cfd0d2",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "getting-started",
+              "doi-basics"
+            ]
+          },
+          {
+            "group": "User Guides",
+            "pages": [
+              "guides/student",
+              "guides/faculty",
+              "guides/individual",
+              "guides/publisher",
+              "guides/admin"
+            ]
+          },
+          {
+            "group": "Membership & Pricing",
+            "pages": [
+              "membership/plans",
+              "membership/billing",
+              "membership/faq"
+            ]
+          },
+          {
+            "group": "Features",
+            "pages": [
+              "features/doi-generation",
+              "features/plagiarism-check",
+              "features/bulk-actions",
+              "features/content-types"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "DOI generation compliant with DataCite global standards",
+    "Support for 30+ research content types",
+    "One-click plagiarism checking via DrillBit integration",
+    "Bulk upload and download for institutions",
+    "Department-level approval workflows",
+    "Payment in INR via UPI, cards, and bank transfer",
+    "GST-compliant invoicing",
+    "ORCID citation analytics (coming soon)",
+    "Regional language support in Hindi & English (coming soon)",
+    "AI-powered discovery (coming soon)"
+  ],
+  "publicApiSurface": [
+    "DOI submission form (upload + metadata)",
+    "Bulk upload/download template",
+    "Plagiarism check trigger (checkbox on DOI form)",
+    "Institution admin approval dashboard",
+    "Credit management for institutions",
+    "Account registration (student, faculty, individual, publisher, admin)",
+    "DOI status tracking"
+  ]
+}
